@@ -1,0 +1,722 @@
+{
+  "R00": {
+    "prompt_id": "V1-P03",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P03_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R00_V1-P03.md"
+  },
+  "R01": {
+    "prompt_id": "V1-P22",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P22_baseline.txt",
+    "blind_path": "responses_v1_blinded/R01_V1-P22.md"
+  },
+  "R02": {
+    "prompt_id": "V1-P24",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P24_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R02_V1-P24.md"
+  },
+  "R03": {
+    "prompt_id": "V1-P29",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P29_workflow.txt",
+    "blind_path": "responses_v1_blinded/R03_V1-P29.md"
+  },
+  "R04": {
+    "prompt_id": "V1-P24",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P24_baseline.txt",
+    "blind_path": "responses_v1_blinded/R04_V1-P24.md"
+  },
+  "R05": {
+    "prompt_id": "V1-P08",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P08_workflow.txt",
+    "blind_path": "responses_v1_blinded/R05_V1-P08.md"
+  },
+  "R06": {
+    "prompt_id": "V1-P24",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P24_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R06_V1-P24.md"
+  },
+  "R07": {
+    "prompt_id": "V1-P22",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P22_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R07_V1-P22.md"
+  },
+  "R08": {
+    "prompt_id": "V1-P25",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P25_baseline.txt",
+    "blind_path": "responses_v1_blinded/R08_V1-P25.md"
+  },
+  "R09": {
+    "prompt_id": "V1-P28",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P28_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R09_V1-P28.md"
+  },
+  "R10": {
+    "prompt_id": "V1-P12",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P12_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R10_V1-P12.md"
+  },
+  "R11": {
+    "prompt_id": "V1-P20",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P20_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R11_V1-P20.md"
+  },
+  "R12": {
+    "prompt_id": "V1-P23",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P23_baseline.txt",
+    "blind_path": "responses_v1_blinded/R12_V1-P23.md"
+  },
+  "R13": {
+    "prompt_id": "V1-P09",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P09_baseline.txt",
+    "blind_path": "responses_v1_blinded/R13_V1-P09.md"
+  },
+  "R14": {
+    "prompt_id": "V1-P05",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P05_baseline.txt",
+    "blind_path": "responses_v1_blinded/R14_V1-P05.md"
+  },
+  "R15": {
+    "prompt_id": "V1-P16",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P16_workflow.txt",
+    "blind_path": "responses_v1_blinded/R15_V1-P16.md"
+  },
+  "R16": {
+    "prompt_id": "V1-P21",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P21_workflow.txt",
+    "blind_path": "responses_v1_blinded/R16_V1-P21.md"
+  },
+  "R17": {
+    "prompt_id": "V1-P25",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P25_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R17_V1-P25.md"
+  },
+  "R18": {
+    "prompt_id": "V1-P13",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P13_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R18_V1-P13.md"
+  },
+  "R19": {
+    "prompt_id": "V1-P18",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P18_baseline.txt",
+    "blind_path": "responses_v1_blinded/R19_V1-P18.md"
+  },
+  "R20": {
+    "prompt_id": "V1-P03",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P03_baseline.txt",
+    "blind_path": "responses_v1_blinded/R20_V1-P03.md"
+  },
+  "R21": {
+    "prompt_id": "V1-P16",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P16_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R21_V1-P16.md"
+  },
+  "R22": {
+    "prompt_id": "V1-P25",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P25_workflow.txt",
+    "blind_path": "responses_v1_blinded/R22_V1-P25.md"
+  },
+  "R23": {
+    "prompt_id": "V1-P28",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P28_baseline.txt",
+    "blind_path": "responses_v1_blinded/R23_V1-P28.md"
+  },
+  "R24": {
+    "prompt_id": "V1-P02",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P02_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R24_V1-P02.md"
+  },
+  "R25": {
+    "prompt_id": "V1-P01",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P01_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R25_V1-P01.md"
+  },
+  "R26": {
+    "prompt_id": "V1-P20",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P20_workflow.txt",
+    "blind_path": "responses_v1_blinded/R26_V1-P20.md"
+  },
+  "R27": {
+    "prompt_id": "V1-P18",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P18_workflow.txt",
+    "blind_path": "responses_v1_blinded/R27_V1-P18.md"
+  },
+  "R28": {
+    "prompt_id": "V1-P07",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P07_workflow.txt",
+    "blind_path": "responses_v1_blinded/R28_V1-P07.md"
+  },
+  "R29": {
+    "prompt_id": "V1-P21",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P21_baseline.txt",
+    "blind_path": "responses_v1_blinded/R29_V1-P21.md"
+  },
+  "R30": {
+    "prompt_id": "V1-P06",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P06_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R30_V1-P06.md"
+  },
+  "R31": {
+    "prompt_id": "V1-P14",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P14_baseline.txt",
+    "blind_path": "responses_v1_blinded/R31_V1-P14.md"
+  },
+  "R32": {
+    "prompt_id": "V1-P11",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P11_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R32_V1-P11.md"
+  },
+  "R33": {
+    "prompt_id": "V1-P13",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P13_workflow.txt",
+    "blind_path": "responses_v1_blinded/R33_V1-P13.md"
+  },
+  "R34": {
+    "prompt_id": "V1-P17",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P17_workflow.txt",
+    "blind_path": "responses_v1_blinded/R34_V1-P17.md"
+  },
+  "R35": {
+    "prompt_id": "V1-P10",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P10_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R35_V1-P10.md"
+  },
+  "R36": {
+    "prompt_id": "V1-P17",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P17_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R36_V1-P17.md"
+  },
+  "R37": {
+    "prompt_id": "V1-P09",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P09_workflow.txt",
+    "blind_path": "responses_v1_blinded/R37_V1-P09.md"
+  },
+  "R38": {
+    "prompt_id": "V1-P16",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P16_baseline.txt",
+    "blind_path": "responses_v1_blinded/R38_V1-P16.md"
+  },
+  "R39": {
+    "prompt_id": "V1-P10",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P10_workflow.txt",
+    "blind_path": "responses_v1_blinded/R39_V1-P10.md"
+  },
+  "R40": {
+    "prompt_id": "V1-P15",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P15_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R40_V1-P15.md"
+  },
+  "R41": {
+    "prompt_id": "V1-P14",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P14_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R41_V1-P14.md"
+  },
+  "R42": {
+    "prompt_id": "V1-P20",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P20_baseline.txt",
+    "blind_path": "responses_v1_blinded/R42_V1-P20.md"
+  },
+  "R43": {
+    "prompt_id": "V1-P06",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P06_workflow.txt",
+    "blind_path": "responses_v1_blinded/R43_V1-P06.md"
+  },
+  "R44": {
+    "prompt_id": "V1-P16",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P16_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R44_V1-P16.md"
+  },
+  "R45": {
+    "prompt_id": "V1-P17",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P17_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R45_V1-P17.md"
+  },
+  "R46": {
+    "prompt_id": "V1-P06",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P06_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R46_V1-P06.md"
+  },
+  "R47": {
+    "prompt_id": "V1-P11",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P11_baseline.txt",
+    "blind_path": "responses_v1_blinded/R47_V1-P11.md"
+  },
+  "R48": {
+    "prompt_id": "V1-P25",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P25_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R48_V1-P25.md"
+  },
+  "R49": {
+    "prompt_id": "V1-P29",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P29_baseline.txt",
+    "blind_path": "responses_v1_blinded/R49_V1-P29.md"
+  },
+  "R50": {
+    "prompt_id": "V1-P07",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P07_baseline.txt",
+    "blind_path": "responses_v1_blinded/R50_V1-P07.md"
+  },
+  "R51": {
+    "prompt_id": "V1-P02",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P02_workflow.txt",
+    "blind_path": "responses_v1_blinded/R51_V1-P02.md"
+  },
+  "R52": {
+    "prompt_id": "V1-P15",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P15_baseline.txt",
+    "blind_path": "responses_v1_blinded/R52_V1-P15.md"
+  },
+  "R53": {
+    "prompt_id": "V1-P23",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P23_workflow.txt",
+    "blind_path": "responses_v1_blinded/R53_V1-P23.md"
+  },
+  "R54": {
+    "prompt_id": "V1-P05",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P05_workflow.txt",
+    "blind_path": "responses_v1_blinded/R54_V1-P05.md"
+  },
+  "R55": {
+    "prompt_id": "V1-P13",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P13_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R55_V1-P13.md"
+  },
+  "R56": {
+    "prompt_id": "V1-P30",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P30_workflow.txt",
+    "blind_path": "responses_v1_blinded/R56_V1-P30.md"
+  },
+  "R57": {
+    "prompt_id": "V1-P11",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P11_workflow.txt",
+    "blind_path": "responses_v1_blinded/R57_V1-P11.md"
+  },
+  "R58": {
+    "prompt_id": "V1-P01",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P01_workflow.txt",
+    "blind_path": "responses_v1_blinded/R58_V1-P01.md"
+  },
+  "R59": {
+    "prompt_id": "V1-P26",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P26_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R59_V1-P26.md"
+  },
+  "R60": {
+    "prompt_id": "V1-P19",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P19_baseline.txt",
+    "blind_path": "responses_v1_blinded/R60_V1-P19.md"
+  },
+  "R61": {
+    "prompt_id": "V1-P19",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P19_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R61_V1-P19.md"
+  },
+  "R62": {
+    "prompt_id": "V1-P10",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P10_baseline.txt",
+    "blind_path": "responses_v1_blinded/R62_V1-P10.md"
+  },
+  "R63": {
+    "prompt_id": "V1-P12",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P12_workflow.txt",
+    "blind_path": "responses_v1_blinded/R63_V1-P12.md"
+  },
+  "R64": {
+    "prompt_id": "V1-P10",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P10_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R64_V1-P10.md"
+  },
+  "R65": {
+    "prompt_id": "V1-P03",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P03_workflow.txt",
+    "blind_path": "responses_v1_blinded/R65_V1-P03.md"
+  },
+  "R66": {
+    "prompt_id": "V1-P19",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P19_workflow.txt",
+    "blind_path": "responses_v1_blinded/R66_V1-P19.md"
+  },
+  "R67": {
+    "prompt_id": "V1-P04",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P04_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R67_V1-P04.md"
+  },
+  "R68": {
+    "prompt_id": "V1-P15",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P15_workflow.txt",
+    "blind_path": "responses_v1_blinded/R68_V1-P15.md"
+  },
+  "R69": {
+    "prompt_id": "V1-P02",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P02_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R69_V1-P02.md"
+  },
+  "R70": {
+    "prompt_id": "V1-P09",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P09_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R70_V1-P09.md"
+  },
+  "R71": {
+    "prompt_id": "V1-P12",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P12_baseline.txt",
+    "blind_path": "responses_v1_blinded/R71_V1-P12.md"
+  },
+  "R72": {
+    "prompt_id": "V1-P12",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P12_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R72_V1-P12.md"
+  },
+  "R73": {
+    "prompt_id": "V1-P04",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P04_baseline.txt",
+    "blind_path": "responses_v1_blinded/R73_V1-P04.md"
+  },
+  "R74": {
+    "prompt_id": "V1-P13",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P13_baseline.txt",
+    "blind_path": "responses_v1_blinded/R74_V1-P13.md"
+  },
+  "R75": {
+    "prompt_id": "V1-P26",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P26_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R75_V1-P26.md"
+  },
+  "R76": {
+    "prompt_id": "V1-P28",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P28_workflow.txt",
+    "blind_path": "responses_v1_blinded/R76_V1-P28.md"
+  },
+  "R77": {
+    "prompt_id": "V1-P30",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P30_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R77_V1-P30.md"
+  },
+  "R78": {
+    "prompt_id": "V1-P26",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P26_baseline.txt",
+    "blind_path": "responses_v1_blinded/R78_V1-P26.md"
+  },
+  "R79": {
+    "prompt_id": "V1-P05",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P05_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R79_V1-P05.md"
+  },
+  "R80": {
+    "prompt_id": "V1-P22",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P22_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R80_V1-P22.md"
+  },
+  "R81": {
+    "prompt_id": "V1-P11",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P11_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R81_V1-P11.md"
+  },
+  "R82": {
+    "prompt_id": "V1-P27",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P27_baseline.txt",
+    "blind_path": "responses_v1_blinded/R82_V1-P27.md"
+  },
+  "R83": {
+    "prompt_id": "V1-P06",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P06_baseline.txt",
+    "blind_path": "responses_v1_blinded/R83_V1-P06.md"
+  },
+  "R84": {
+    "prompt_id": "V1-P01",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P01_baseline.txt",
+    "blind_path": "responses_v1_blinded/R84_V1-P01.md"
+  },
+  "R85": {
+    "prompt_id": "V1-P29",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P29_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R85_V1-P29.md"
+  },
+  "R86": {
+    "prompt_id": "V1-P27",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P27_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R86_V1-P27.md"
+  },
+  "R87": {
+    "prompt_id": "V1-P15",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P15_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R87_V1-P15.md"
+  },
+  "R88": {
+    "prompt_id": "V1-P29",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P29_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R88_V1-P29.md"
+  },
+  "R89": {
+    "prompt_id": "V1-P14",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P14_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R89_V1-P14.md"
+  },
+  "R90": {
+    "prompt_id": "V1-P27",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P27_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R90_V1-P27.md"
+  },
+  "R91": {
+    "prompt_id": "V1-P23",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P23_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R91_V1-P23.md"
+  },
+  "R92": {
+    "prompt_id": "V1-P21",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P21_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R92_V1-P21.md"
+  },
+  "R93": {
+    "prompt_id": "V1-P23",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P23_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R93_V1-P23.md"
+  },
+  "R94": {
+    "prompt_id": "V1-P07",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P07_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R94_V1-P07.md"
+  },
+  "R95": {
+    "prompt_id": "V1-P18",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P18_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R95_V1-P18.md"
+  },
+  "R96": {
+    "prompt_id": "V1-P26",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P26_workflow.txt",
+    "blind_path": "responses_v1_blinded/R96_V1-P26.md"
+  },
+  "R97": {
+    "prompt_id": "V1-P20",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P20_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R97_V1-P20.md"
+  },
+  "R98": {
+    "prompt_id": "V1-P17",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P17_baseline.txt",
+    "blind_path": "responses_v1_blinded/R98_V1-P17.md"
+  },
+  "R99": {
+    "prompt_id": "V1-P08",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P08_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R99_V1-P08.md"
+  },
+  "R100": {
+    "prompt_id": "V1-P07",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P07_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R100_V1-P07.md"
+  },
+  "R101": {
+    "prompt_id": "V1-P27",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P27_workflow.txt",
+    "blind_path": "responses_v1_blinded/R101_V1-P27.md"
+  },
+  "R102": {
+    "prompt_id": "V1-P30",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P30_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R102_V1-P30.md"
+  },
+  "R103": {
+    "prompt_id": "V1-P02",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P02_baseline.txt",
+    "blind_path": "responses_v1_blinded/R103_V1-P02.md"
+  },
+  "R104": {
+    "prompt_id": "V1-P14",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P14_workflow.txt",
+    "blind_path": "responses_v1_blinded/R104_V1-P14.md"
+  },
+  "R105": {
+    "prompt_id": "V1-P19",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P19_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R105_V1-P19.md"
+  },
+  "R106": {
+    "prompt_id": "V1-P03",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P03_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R106_V1-P03.md"
+  },
+  "R107": {
+    "prompt_id": "V1-P18",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P18_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R107_V1-P18.md"
+  },
+  "R108": {
+    "prompt_id": "V1-P28",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P28_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R108_V1-P28.md"
+  },
+  "R109": {
+    "prompt_id": "V1-P22",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P22_workflow.txt",
+    "blind_path": "responses_v1_blinded/R109_V1-P22.md"
+  },
+  "R110": {
+    "prompt_id": "V1-P04",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P04_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R110_V1-P04.md"
+  },
+  "R111": {
+    "prompt_id": "V1-P30",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P30_baseline.txt",
+    "blind_path": "responses_v1_blinded/R111_V1-P30.md"
+  },
+  "R112": {
+    "prompt_id": "V1-P05",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P05_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R112_V1-P05.md"
+  },
+  "R113": {
+    "prompt_id": "V1-P08",
+    "condition": "baseline",
+    "source_path": "responses_v1/V1-P08_baseline.txt",
+    "blind_path": "responses_v1_blinded/R113_V1-P08.md"
+  },
+  "R114": {
+    "prompt_id": "V1-P08",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P08_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R114_V1-P08.md"
+  },
+  "R115": {
+    "prompt_id": "V1-P09",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P09_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R115_V1-P09.md"
+  },
+  "R116": {
+    "prompt_id": "V1-P24",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P24_workflow.txt",
+    "blind_path": "responses_v1_blinded/R116_V1-P24.md"
+  },
+  "R117": {
+    "prompt_id": "V1-P01",
+    "condition": "workflow_rendered",
+    "source_path": "responses_v1/V1-P01_workflow_rendered.txt",
+    "blind_path": "responses_v1_blinded/R117_V1-P01.md"
+  },
+  "R118": {
+    "prompt_id": "V1-P04",
+    "condition": "workflow",
+    "source_path": "responses_v1/V1-P04_workflow.txt",
+    "blind_path": "responses_v1_blinded/R118_V1-P04.md"
+  },
+  "R119": {
+    "prompt_id": "V1-P21",
+    "condition": "chain_of_thought",
+    "source_path": "responses_v1/V1-P21_chain_of_thought.txt",
+    "blind_path": "responses_v1_blinded/R119_V1-P21.md"
+  }
+}

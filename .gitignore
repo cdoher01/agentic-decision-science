@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Secrets and local config
+.env
+.env.local
+*.secret
+secrets.json
+
+# Build / dist
+build/
+dist/
+*.egg
+
+# Rater run artifacts that shouldn't be committed
+# (rater_outputs/ IS committed — reproducibility. These are local-only.)
+*.log
+run.log
+eval/.rater_cache/
+
+# Scratch
+scratch/
+tmp/
+*.tmp
