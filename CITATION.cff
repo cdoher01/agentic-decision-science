@@ -1,13 +1,13 @@
 cff-version: 1.2.0
-message: "If you use this framework or evaluation data, please cite the accompanying paper."
+message: "If you use this framework or evaluation data, please cite the accompanying technical report."
 title: "Agentic Decision Science: A Rigor-Deficit Account of Agentic AI Failure"
 authors:
   - family-names: Doherty
     given-names: Connor
 type: software
-repository-code: "https://github.com/REPLACE_WITH_ACTUAL/agentic-decision-science"
+repository-code: "https://github.com/cdoher01/agentic-decision-science"
 license: Apache-2.0
-version: "1.0"
+version: "0.1.0"
 date-released: "2026-05-08"
 keywords:
   - agentic AI
@@ -17,11 +17,13 @@ keywords:
   - structured reasoning
   - prompt engineering
 preferred-citation:
-  type: article
+  type: report
   title: "Judgment as a First-Class Primitive: A Rigor-Deficit Account of Agentic AI Failure"
   authors:
     - family-names: Doherty
       given-names: Connor
   year: 2026
-  journal: "arXiv preprint"
-  notes: "arXiv identifier to be added upon submission"
+  month: 5
+  institution:
+    name: "Harvard University"
+  url: "https://github.com/cdoher01/agentic-decision-science"
